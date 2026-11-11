@@ -6,11 +6,15 @@ from: markdown+emoji
 
 ## <span>Get in touch!</span>
 
-Email Tom at:
 
 ::: {style="text-align: center;"}
 
+**Email Tom at:**
+
 `tom [dot] sasani [at] uga [dot] edu`
+
+*Please refrain from using AI to draft emails &mdash; I want to hear from <u>you</u>!*
+
 :::
 
 <!-- We're located at: 
