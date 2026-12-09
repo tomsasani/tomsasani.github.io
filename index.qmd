@@ -9,22 +9,23 @@ toc: false
 # fontsize: "14"
 ---
 ::: {.text-center}
-# <span class="span_generic">Welcome!</span>
+# [Welcome!]{.grad-anim}
 :::
+
 \
 
-#### We're a new lab in the [Department of Genetics](https://www.genetics.uga.edu/) at the University of Georgia.
+---
 
-#### We use **model systems**, **DNA sequencing**, and new **computational methods** to study mutation rate evolution.
+::: {.text-center}
+#### We're a new lab in the [Department of Genetics](https://www.genetics.uga.edu/) @ UGA.
+
+#### We study the evolution of germline and somatic mutation rates.
+:::
+
+---
 
 \
 
 ::: {.announcement-banner}
 The Sasani Lab is officially opening in January 2027! 
-:::
-
-\ 
-
-::: {.text-center}
-Read more about our [lab expectations](lab_expectations.qmd).
 :::

@@ -46,27 +46,27 @@ h1,
 h2 {
   font-family: "Hanken Grotesk", sans-serif;
   font-style: normal;
-  color: #eae9e5;
 }
 
 h3 {
   font-family: "Hanken Grotesk", sans-serif;
   font-style: normal;
   color: #000000;
+  font-weight: 700;
+  font-size: 2.75rem;
 }
 
-h1 {
-  font-weight: 700;
-  font-size: 2.5rem;
+h1 {font-weight: 800; font-size: 2.5rem;   color: #000000;
 }
 
 h2 {
-  font-weight: 500;
+  font-weight: 300;
   font-size: 1.75rem;
+  color: #eae9e5;
 }
 
 h3 {
-  font-weight: 500;
+  font-weight: 700;
   font-size: 1.5rem;
 }
 
@@ -79,16 +79,46 @@ h4 {
 
 h1 span,
 h2 span {
-  // display: inline;
+  display: inline;
   position: relative;
   z-index: 1;
-  background-color: #004E60;
+  background: linear-gradient(135deg, #BA0C2F, #E4002B);
   padding: 0 6px;
   border-radius: 4px;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-  display: inline-block;
-  // transform: skew(-5deg);
+  /* transform: skew(-5deg); */
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #BA0C2F, #E4002B);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-weight: bold; /* Optional: thicker fonts show gradients better */
+}
+
+.grad-anim {
+  --bg-size: 200%;
+  --c1: #BA0C2F;
+  --c2: #E4002B;
+  background: linear-gradient(90deg, var(--c1), var(--c2), var(--c1)) 0 0 / var(--bg-size) 100%;
+  -webkit-background-clip: text;
+  
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .grad-anim {
+  animation: shift-grad 4s ease-out 3 forwards;  }
+}
+
+@keyframes shift-grad {
+  to {
+    background-position: var(--bg-size) 0;
+  }
 }
 
 .navbar li.nav-item a.nav-link {

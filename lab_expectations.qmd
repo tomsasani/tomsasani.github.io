@@ -6,7 +6,7 @@ date: last-modified
 date-format: "YYYY-MM-DD"
 ---
 
-## <span class="span_generic">Lab expectations</span>
+# [Lab expectations]{.gradient-text}
 
 Credit to [Jeff Ross-Ibarra](https://rilab.ucdavis.edu/index.html), from whom I've borrowed much of this content.
 
@@ -65,7 +65,14 @@ Regardless, I will fund registration and travel to at least one conference per y
 Depending on meeting locations/costs, I'm happy to fund attendance at >1 conferences. 
 Please provide ample time before submission deadlines for me to review abstracts and posters, and for practicing talks.
 
-### Authorship
+### Publications and Authorship
+
+#### Where do we submit?
+
+Whenever possible, we aim to publish our work in society journals (e.g., *Genetics*, *Molecular Biology & Evolution*, *American Journal of Human Genetics*) and open-access venues (e.g., *PLoS Genetics*, *eLife*).
+Publishing papers can be expensive, and we value not-for-profit journals that use their fees to support the scientific community. 
+
+#### Who gets to be an author?
 
 We follow the [ICJME rules](http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) for authorship:
 

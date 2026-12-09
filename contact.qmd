@@ -4,10 +4,15 @@ from: markdown+emoji
 ---
 \
 
-## <span>Get in touch!</span>
+::: {style="text-align: center;"}
+# [Get in touch!]{.gradient-text}
+:::
 
+
+---
 
 ::: {style="text-align: center;"}
+
 
 **Email Tom at:**
 
@@ -15,9 +20,11 @@ from: markdown+emoji
 
 *Please refrain from using AI to draft emails &mdash; I want to hear from <u>you</u>!*
 
+
 :::
 
-<!-- We're located at: 
+---
+\
 
 ::: {style="text-align: center;"}
 
@@ -26,4 +33,4 @@ from: markdown+emoji
 University of Georgia\
 Athens, GA 30602\
 
-::: -->
+:::

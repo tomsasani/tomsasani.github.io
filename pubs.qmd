@@ -21,8 +21,8 @@ Mokveld T, Dolzhenko E, Dashnow H, Nicholas TJ, **Sasani TA**, van der Sanden B,
 
 Ashbrook DG, **Sasani TA**, Maksimov M, Gunturkun MH, Ma N, Villani F, Ren Y, Rothschild D, Chen H, Lu L, Colonna V, Dumont B, Harris K, Gymrek M, Pritchard JK, Palmer AA, Williams RW. Private and sub-family specific mutations of founder haplotypes in the BXD family reveal phenotypic consequences relevant to health and disease (2022). [*bioRxiv.*](https://www.biorxiv.org/content/10.1101/2022.04.21.489063v1.abstract)
 
-<!-- ## <span class="gradient-highlight">Peer-reviewed manuscripts</span> -->
 ## <span class="span_generic">Peer-reviewed manuscripts</span>
+
 
 Xu K, Zhang Y, Baldwin-Brown J, **Sasani TA**, Phadnis N, Miller MP, Rog O. Decoding chromosome organization using CheC-PLS: chromosome conformation by proximity labeling and long-read sequencing (2026). [*Journal of Genetics and Genomics.*](https://www.sciencedirect.com/science/article/pii/S1673852726001761?via%3Dihub)
 
